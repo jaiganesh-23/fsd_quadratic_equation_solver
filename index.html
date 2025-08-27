@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quadratic Equation Solver</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Quadratic Equation Solver</h1>
+        <p class="subtitle">Solve equations of the form ax² + bx + c = 0</p>
+        
+        <div class="equation-display">
+            <span id="equationDisplay">ax² + bx + c = 0</span>
+        </div>
+
+        <form id="quadraticForm">
+            <div class="input-row">
+                <div class="input-group">
+                    <label for="coeffA">Coefficient a:</label>
+                    <input type="number" id="coeffA" step="any" placeholder="Enter a" required>
+                </div>
+                <div class="operator">x² +</div>
+                <div class="input-group">
+                    <label for="coeffB">Coefficient b:</label>
+                    <input type="number" id="coeffB" step="any" placeholder="Enter b">
+                </div>
+                <div class="operator">x +</div>
+                <div class="input-group">
+                    <label for="coeffC">Coefficient c:</label>
+                    <input type="number" id="coeffC" step="any" placeholder="Enter c">
+                </div>
+                <div class="operator">= 0</div>
+            </div>
+
+            <button type="submit">Solve Equation</button>
+        </form>
+
+        <div id="result" class="result">
+            <h3 id="resultTitle"></h3>
+            <div id="resultContent"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
